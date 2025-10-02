@@ -1,0 +1,80 @@
+.experience {
+  padding: 4rem 2rem;
+  background: #ffffff; /* terang */
+  color: #1f2937; /* teks abu gelap */
+}
+
+.experience h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #60a5fa; /* biru elegan */
+}
+
+/* Timeline Container */
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 2rem;
+  border-left: 3px solid #60a5fa; /* garis biru */
+}
+
+/* Timeline Item */
+.timelineItem {
+  position: relative;
+  margin-bottom: 2.5rem;
+  padding-left: 2rem;
+}
+
+/* Circle Accent */
+.circle {
+  position: absolute;
+  left: -11px;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  background: #1e40af;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 3px #1e40af33; /* glow tipis */
+}
+
+/* Content Card */
+.timelineContent {
+  background: #f9fafb; /* abu terang */
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timelineContent:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Role Title */
+.role {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+/* Company + Year */
+.company {
+  display: block;
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+/* Description */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #4b5563;
+}

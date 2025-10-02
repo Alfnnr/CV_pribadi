@@ -1,0 +1,65 @@
+.projects {
+  padding: 80px 20px;
+  background: #111827; /* dark gray */
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #f9fafb; /* putih terang */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #1f2937; /* abu-abu gelap */
+  border: 2px solid #3b82f6; /* biru aksen */
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+  color: #f3f4f6;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #8b5cf6; /* ungu aksen pas hover */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #60a5fa; /* biru terang */
+}
+
+.cardDesc {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #d1d5db; /* abu terang */
+}
+
+.cardLink {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #3b82f6;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.cardLink:hover {
+  background: #2563eb; /* biru lebih tua */
+}

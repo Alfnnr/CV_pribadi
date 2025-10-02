@@ -1,0 +1,47 @@
+.footer {
+  background: #0f172a; /* sama seperti navbar (bg-slate-900) */
+  color: #94a3b8; /* slate-400 */
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #1e293b; /* garis tipis elegan */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.copy {
+  font-size: 0.9rem;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+.links a {
+  text-decoration: none;
+  color: #94a3b8; /* slate-400 */
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.links a:hover {
+  color: #60a5fa; /* biru modern */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}

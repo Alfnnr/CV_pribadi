@@ -1,0 +1,73 @@
+.contact {
+  padding: 80px 20px;
+  background: #111827; /* dark background */
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #f9fafb; /* putih terang */
+}
+
+.form {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form input,
+.form textarea {
+  padding: 12px 16px;
+  border: 2px solid #374151; /* abu gelap */
+  border-radius: 8px;
+  background: #1f2937;
+  color: #f9fafb;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #9ca3af; /* abu terang */
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: #3b82f6; /* biru */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4); /* glow biru */
+}
+
+.btn {
+  background: #3b82f6 !important;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2563eb !important; /* biru lebih tua */
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.social a {
+  color: #9ca3af;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.social a:hover {
+  color: #3b82f6; /* biru pas hover */
+}
